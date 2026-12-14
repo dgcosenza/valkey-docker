@@ -1,0 +1,30 @@
+services:
+  valkey:
+    image: dgcosenza/valkey:latest
+    container_name: valkey
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=16m
+    volumes:
+      - valkey_data:/data
+    environment:
+      TZ: UTC
+      VALKEYCLI_AUTH: ${VALKEY_PASSWORD:?Set VALKEY_PASSWORD in .env}
+    command:
+      - sh
+      - -c
+      - exec valkey-server --appendonly yes --requirepass "${VALKEYCLI_AUTH}"
+    networks:
+      - internal
+
+volumes:
+  valkey_data:
+
+networks:
+  internal:
+    internal: true
