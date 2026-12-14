@@ -1,0 +1,12 @@
+title = "Gitleaks configuration for dgcosenza/valkey-docker"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public Valkey release tarball SHA-256 checksums in Dockerfile (from valkey-io/valkey-hashes)"
+paths = ['''^Dockerfile$''']
+regexTarget = "secret"
+regexes = [
+  '''^[0-9a-f]{64}$''',
+]
