@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/valkey` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [9.2.2] - 2026-12-18
+
+### Automated Daily Build
+- Verified components: Valkey `9.2.2`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (13 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/valkey@sha256:9e850f9cb58cc81d1ecc04215cac3b017cad0ea060e2843fdb8a6fc2b04e622c` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [9.2.2] - 2026-12-17
 
 ### Automated Daily Build
