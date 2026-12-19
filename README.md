@@ -59,14 +59,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 35.3 MB, arm64: 35.8 MB` |
-| Last verified build (UTC) | `2026-12-18` |
-| Published multi-arch digest | `dgcosenza/valkey@sha256:9e850f9cb58cc81d1ecc04215cac3b017cad0ea060e2843fdb8a6fc2b04e622c` |
-| GHCR mirror | `ghcr.io/dgcosenza/valkey@sha256:9e850f9cb58cc81d1ecc04215cac3b017cad0ea060e2843fdb8a6fc2b04e622c` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/valkey@sha256:9e850f9cb58cc81d1ecc04215cac3b017cad0ea060e2843fdb8a6fc2b04e622c` |
+| Last verified build (UTC) | `2026-12-19` |
+| Published multi-arch digest | `dgcosenza/valkey@sha256:b9baf53d7b1f655e2ca38998f6a2cbab5bb4e8c9b862c7bc737da6c409d80b3b` |
+| GHCR mirror | `ghcr.io/dgcosenza/valkey@sha256:b9baf53d7b1f655e2ca38998f6a2cbab5bb4e8c9b862c7bc737da6c409d80b3b` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/valkey@sha256:b9baf53d7b1f655e2ca38998f6a2cbab5bb4e8c9b862c7bc737da6c409d80b3b` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (13 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+3 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642` (+5 more in CI artifacts).
 <!-- versions:end -->
 
 ---
