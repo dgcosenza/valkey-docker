@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-BSD--3--Clause-green?logo=opensourceinitiative&logoColor=white)](https://github.com/valkey-io/valkey/blob/unstable/COPYING)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/valkey-docker?logo=github)](https://github.com/dgcosenza/valkey-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Valkey 9](https://valkey.io/) (Linux Foundation BSD-3-Clause in-memory key-value datastore) with OpenSSL TLS (`BUILD_TLS=yes`) and jemalloc. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/valkey`), **GH
 | `<version>` (e.g. `9.2.2`) | Moving | Latest verified Debian 13 security rebuild of that Valkey release. |
 | `9` | Moving | Latest verified Valkey 9.x stable build. |
 | `latest` | Moving | Latest verified build tracking the newest official Valkey 9 release. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
