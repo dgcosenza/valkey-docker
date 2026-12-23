@@ -61,9 +61,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 35.3 MB, arm64: 35.8 MB` |
 | Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/valkey@sha256:9d34593ddaabb8486f8e4c7a566600d242f13443a3a47f2aa8d3600bd24ae90f` |
-| GHCR mirror | `ghcr.io/dgcosenza/valkey@sha256:9d34593ddaabb8486f8e4c7a566600d242f13443a3a47f2aa8d3600bd24ae90f` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/valkey@sha256:9d34593ddaabb8486f8e4c7a566600d242f13443a3a47f2aa8d3600bd24ae90f` |
+| Published multi-arch digest | `dgcosenza/valkey@sha256:2c64ae0b923f220a074713208ca9bce311bfccc12b129613aebfd87ac0e6275f` |
+| GHCR mirror | `ghcr.io/dgcosenza/valkey@sha256:2c64ae0b923f220a074713208ca9bce311bfccc12b129613aebfd87ac0e6275f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/valkey@sha256:2c64ae0b923f220a074713208ca9bce311bfccc12b129613aebfd87ac0e6275f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
 
