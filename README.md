@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Databases & Caches):** Linux Foundation open-source in-memory key-value data store (Valkey 9, BSD-licensed Redis-compatible drop-in) for caching, sessions, queues, and pub/sub with TLS.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Valkey 9](https://valkey.io/) (Linux Foundation BSD-3-Clause in-memory key-value datastore) with OpenSSL TLS (`BUILD_TLS=yes`) and jemalloc. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/valkey`](https://hub.docker.com/r/dgcosenza/valkey)
@@ -45,7 +47,7 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 
 `dgcosenza/valkey` compiles official SHA-256-verified Valkey 9 source releases (checked against `valkey-io/valkey-hashes`) on **Debian 13 (`trixie-slim`)** for both `linux/amd64` and `linux/arm64`:
 
-- **Drop-in replacement for `valkey/valkey:9` and Redis:** Preserves `/data` volume, `valkey` (`999:999`), port `6379`, `VALKEYCLI_AUTH` / `REDISCLI_AUTH` authentication, and `valkey-server` / `valkey-cli` / `valkey-sentinel` binaries — while running **non-root by default** under `tini`.
+- **Drop-in replacement for `valkey/valkey:9` and Redis:** Preserves `/data` volume, `valkey` (`999:999`), port `6379`, `VALKEYCLI_AUTH` / `REDISCLI_AUTH` authentication, and `valkey-server` / `valkey-cli` / `valkey-sentinel` binaries - while running **non-root by default** under `tini`.
 - **Rootless & read-only rootfs ready:** Verified natively on both architectures under `--read-only --cap-drop ALL --security-opt no-new-privileges:true`.
 - **Hardened supply chain:** Zero fixable CVEs (Trivy + Grype on SPDX SBOM), Dive `>= 95%`, keyless Cosign OIDC signatures, SPDX + CycloneDX SBOMs, SLSA Build L3 provenance, and identical multi-registry digests.
 
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/valkey`), **GH
 | `9` | Moving | Latest verified Valkey 9.x stable build. |
 | `latest` | Moving | Latest verified build tracking the newest official Valkey 9 release. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -211,5 +213,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/valkey-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (Valkey):** `BSD-3-Clause` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/valkey-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/valkey-io/valkey/blob/unstable/COPYING).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/valkey-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (Valkey):** `BSD-3-Clause` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/valkey-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/valkey-io/valkey/blob/unstable/COPYING).
