@@ -1,1 +1,1 @@
-Hardened multi-arch Valkey 9 compiled from source on Debian 13 (TLS, rootless, 0 fixable CVEs).
+Valkey 9 open-source Redis-compatible in-memory cache & store (TLS). Rootless Debian 13, 0 CVEs.
